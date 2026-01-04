@@ -1,0 +1,63 @@
+# Underwater Image Denoiser & Object Detection
+
+This project enhances underwater images using denoising techniques and then detects underwater objects using YOLOv8. It is designed for marine research, underwater exploration, and robotics applications.
+
+## Features
+- Underwater image denoising
+- Object detection using YOLOv8
+- Flask based Web Application
+- Real-time preview
+- Supports JPG / PNG image upload
+
+## Tech Stack
+- Python
+- OpenCV
+- NumPy
+- PyTorch
+- YOLOv8
+- Flask
+
+##It helps in applications such as:
+
+-Marine research & ocean observation
+-Autonomous underwater vehicles (AUV)
+-Fisheries monitoring
+-Search and rescue
+-Environmental protection & seabed exploration
+
+Project Objectives
+
+- Improve the quality of underwater images
+- Reduce noise and enhance clarity\
+- Detect underwater objects accurately
+- Provide a simple and user-friendly web system
+- Support real-time usage
+
+##Key Features
+ 1. Underwater Image Denoising
+
+Removes underwater noise
+Enhances brightness and visibility
+Preserves structural details
+Uses OpenCV + filtering based enhancement
+Output is clearer and sharper than raw underwater images
+
+ 2. Object Detection (YOLOv8)
+    
+Trained / configured YOLOv8 deep learning model
+Detects underwater objects such as:
+ Fish
+ Marine organisms
+ Underwater structures / debris
+Draws bounding boxes with confidence score
+High accuracy & fast inference
+
+ 3. Web Application Interface
+
+Built using Flask
+Upload → Denoise → Detect → Show Results
+Displays:
+Uploaded image
+Denoised image
+Detection output
+Clean and simple UI
